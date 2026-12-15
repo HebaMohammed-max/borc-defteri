@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Borç Defteri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Borç Defteri</h1>
+
+  <input type="text" id="nameInput" placeholder="Müşteri adı">
+  <input type="number" id="amountInput" placeholder="Tutar">
+  <button id="addBtn">Ekle</button>
+
+  <h2 id="totalText">Toplam: 0</h2>
+
+  <button id="backupBtn">Yedekle</button>
+  <button id="restoreBtn">Geri Yükle</button>
+  <input type="file" id="fileInput" accept=".txt" style="display:none">
+
+  <ul id="list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
